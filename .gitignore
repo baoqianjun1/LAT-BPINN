@@ -1,0 +1,7 @@
+# Only source files and documentation belong in this release.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/lat_bpinn/
+!/lat_bpinn/*.py
